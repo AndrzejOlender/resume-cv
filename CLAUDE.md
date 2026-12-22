@@ -31,4 +31,4 @@ GitHub Actions workflow (`.github/workflows/main.yml`) runs on push to `master`/
 - Layout: 31/69 column ratio (`\columnratio{0.31}`). Left column = photo, skills, certificates, contact, education, hobby. Right column = header, about me, work experience.
 - Colors: primary `maincol` RGB(48,95,118), dark `darkcol` RGB(70,70,70), light `lightcol` RGB(245,245,245).
 - Assets: `andrzejolender.jpg` (photo), `qrcode.png`.
-- Pre-built PDFs: `CV_AndrzejOlender-EN.pdf`, `CV_AndrzejOlender-PL.pdf`.
+- `CV_AndrzejOlender.pdf` — built PDF (copy of `main.pdf`).
