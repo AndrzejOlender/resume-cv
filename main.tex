@@ -139,7 +139,7 @@
 % --- CV LIST ---
 % renders a compact itemize; param 1: list body (\item ...)
 \newcommand{\cvlist}[1]{
-	{\setlength{\leftmargini}{1.2em}\setlength{\itemsep}{1.5pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2.5pt}%
+	{\setlength{\leftmargini}{1.2em}\setlength{\itemsep}{5pt}\setlength{\parsep}{0pt}\setlength{\topsep}{7pt}%
 	\begin{itemize}{#1}\end{itemize}}
 }
 
@@ -155,11 +155,12 @@
 % Renders a a CV section headline with a nice underline in main color.
 % param 1: section title
 \newcommand{\cvsection}[1] {
-	\vspace{10pt}
+	\vspace{16pt}
 	\cvtext{
 		\textbf{\LARGE{\textcolor{darkcol}{\uppercase{#1}}}}\\[-4pt]
 		\textcolor{maincol}{ \rule{0.1\textwidth}{2pt} } \\
 	}
+	\vspace{8pt}
 }
 
 % --- META SKILL ---
@@ -200,19 +201,20 @@
 		\end{tabular*}
 
 		\ifthenelse{\isempty{#4}}{}{
-			\vspace{2pt}
+			\vspace{6pt}
 			\cvtext{#4}
 		}
 	}
 
 	\ifthenelse{\isempty{#5}}{}{
-		\vspace{1pt}
+		\vspace{6pt}
 		{#5}
 	}
 
 	\ifthenelse{\isempty{#6}}{}{
-		\vspace{4pt}
+		\vspace{14pt}
 		\cvtext{\textbf{Technologies:}}
+		\vspace{4pt}
 		{#6}
 	}
 
@@ -220,7 +222,7 @@
 		\vspace{4pt}
 		{#7}
 	}
-	\vspace{1pt}
+	\vspace{20pt}
 }
 
 % --- CV META EVENT ---
@@ -231,20 +233,22 @@
 % param 4: info text (optional)
 \newcommand{\cvmetaevent}[4] {
 	\textcolor{maincol} {\cvtext{\textbf{#1}}}
+	\vspace{4pt}
 
 	\ifthenelse{\isempty{#2}}{}{
 		\textcolor{darkcol} {\cvtext{\textbf{#2}} }
+		\vspace{4pt}
 	}
 
 	\ifthenelse{\isempty{#3}}{}{
 		\cvtext{{ \textcolor{darkcol} {#3} }}
-		\vspace{3pt}
+		\vspace{4pt}
 	}
 
 	\ifthenelse{\isempty{#4}}{}{
 		\cvtext{#4}
 	}
-	\vspace{10pt}
+	\vspace{26pt}
 }
 
 % --- QR CODE ---
@@ -271,17 +275,17 @@
 % --- META SKILLS ---
 \cvsection{SKILLS}
 
-\cvskill{Linux} {28 years} {0.9} \\[-2pt]
+\cvskill{Linux} {28 years} {0.9} \\[6pt]
 
-\cvskill{Kubernetes (GKE)} {6 years} {0.85} \\[-2pt]
+\cvskill{Kubernetes (GKE)} {6 years} {0.85} \\[6pt]
 
-\cvskill{Google Cloud} {6 years} {0.8} \\[-2pt]
+\cvskill{Google Cloud} {6 years} {0.8} \\[6pt]
 
-\cvskill{Terraform} {5 years} {0.8} \\[-2pt]
+\cvskill{Terraform} {5 years} {0.8} \\[6pt]
 
-\cvskill{GitOps and CI/CD} {6 years} {0.8} \\[-2pt]
+\cvskill{GitOps and CI/CD} {6 years} {0.8} \\[6pt]
 
-\cvskill{AI Agents (MCP, RAG)} {3 years} {0.8} \\[-2pt]
+\cvskill{AI Agents (MCP, RAG)} {3 years} {0.8}
 
 \cvsection{CERTIFICATES}
 
@@ -293,11 +297,11 @@
 
 \cvsection{CONTACT}
 
-\icontext{Phone}{12}{+48 731 017 202}{black}\\[6pt]
-\iconemail{Envelope}{12}{andrzej@olender.io}{andrzej@olender.io}{black}\\[6pt]
-\iconhref{Globe}{12}{olender.io}{https://olender.io}{black}\\[6pt]
-\iconhref{Linkedin}{12}{andrzej-olender}{https://www.linkedin.com/in/andrzej-olender}{black}\\[6pt]
-\iconhref{Github}{12}{AndrzejOlender}{https://github.com/AndrzejOlender}{black}\\[6pt]
+\icontext{Phone}{12}{+48 731 017 202}{black}\\[9pt]
+\iconemail{Envelope}{12}{andrzej@olender.io}{andrzej@olender.io}{black}\\[9pt]
+\iconhref{Globe}{12}{olender.io}{https://olender.io}{black}\\[9pt]
+\iconhref{Linkedin}{12}{andrzej-olender}{https://www.linkedin.com/in/andrzej-olender}{black}\\[9pt]
+\iconhref{Github}{12}{AndrzejOlender}{https://github.com/AndrzejOlender}{black}
 
 \vfill\null
 \end{leftcolumn}
@@ -312,7 +316,6 @@
 		\large{ \textcolor{darkcol} {Dev Platform \& AI Agents} }
 	\end {center}
 \end{minipage}} \\[14pt]
-\vspace{-12pt}
 
 % --- PROFILE ---
 \cvsection{ABOUT ME}
@@ -356,10 +359,11 @@ Over 24 years of professional experience allows me to look at many problems from
         \item Python, FastAPI, LiteLLM
     }}
     {}
-\vfill
+\vfill\null
 \end{rightcolumn}
 \end{paracol}
 
+% --- PAGE 2 ---
 \newpage
 \columnratio{0.31}
 \setlength{\columnsep}{2.2em}
@@ -382,15 +386,6 @@ Over 24 years of professional experience allows me to look at many problems from
 {}
 {1997 - 2002}
 {Automation Technician}
-
-% --- INTERESTS ---
-\cvsection{INTERESTS}
-
-\cvtext{Home automation (Home Assistant, ESP, Zigbee)}\\[4pt]
-\cvtext{HomeLab development}\\[4pt]
-\cvtext{Long-distance running}\\[4pt]
-\cvtext{Photography (formerly professional)}\\[4pt]
-\cvtext{Patination of classic footwear (2nd place at the World Championships -- London 2019)}
 
 \vfill\null
 \end{leftcolumn}
@@ -424,6 +419,7 @@ Over 24 years of professional experience allows me to look at many problems from
         \item Implemented the first Kubernetes clusters in the organization
         \item Migrated applications to Kubernetes together with development teams
         \item Built GitLab CI/CD pipelines and introduced a GitOps-compliant policy
+        \item Automated processes across 30 locations worldwide
     }}
     {\cvlist {
         \item Kubernetes, Docker, GitLab, Helm, Kustomize
@@ -431,6 +427,32 @@ Over 24 years of professional experience allows me to look at many problems from
         \item Zabbix, Prometheus, Grafana, Sentry
     }}
     {}
+\vfill\null
+\end{rightcolumn}
+\end{paracol}
+
+% --- PAGE 3 ---
+\newpage
+\columnratio{0.31}
+\setlength{\columnsep}{2.2em}
+\setlength{\columnseprule}{4pt}
+\colseprulecolor{lightcol}
+\begin{paracol}{2}
+\begin{leftcolumn}
+
+% --- INTERESTS ---
+\cvsection{INTERESTS}
+
+\cvtext{Home automation (Home Assistant, ESP, Zigbee)}\\[10pt]
+\cvtext{HomeLab development}\\[10pt]
+\cvtext{Long-distance running}\\[10pt]
+\cvtext{Photography (formerly professional)}\\[10pt]
+\cvtext{Patination of classic footwear (2nd place at the World Championships -- London 2019)}
+
+\vfill\null
+\end{leftcolumn}
+\begin{rightcolumn}
+
 \cvevent
     {Aug 2017 - Jan 2021}
     {Senior Software Deployment Specialist}
@@ -450,7 +472,7 @@ Over 24 years of professional experience allows me to look at many problems from
     {Oct 2002 - Aug 2017}
     {Senior Technical Specialist}
     {Yakudo Plus}
-    {Service and implementation of electronic labeling devices and software for marking goods in industrial production (EAN13, EAN128, QR Code).}
+    {Service and implementation of electronic labeling devices and software for marking goods in industrial production (EAN13, EAN128, QR Code). Help desk, documentation and training for service partners.}
     {}
     {\cvlist {
         \item .NET, MySQL, Linux Embedded
@@ -459,6 +481,6 @@ Over 24 years of professional experience allows me to look at many problems from
 
 \end{rightcolumn}
 \end{paracol}
-\vspace{10pt}
-{\tiny\linespread{0.85}\selectfont\raggedright\textcolor{darkcol}{Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. Ustaw z 2018, poz. 1000) oraz zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)).}}
+\vspace{24pt}
+{\tiny\raggedright\textcolor{darkcol}{Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. Ustaw z 2018, poz. 1000) oraz zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)).}}
 \end{document}
